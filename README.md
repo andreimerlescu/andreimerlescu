@@ -5,12 +5,9 @@
 
 **I'm a:** 21+ Year Computer Engineer · Entrepreneur · Neurodivergent · Polyglot Programmer &amp; Speaker · [Origin](https://dev.to/andreimerlescu/my-professional-story-two-names-thirty-years-of-scaffolded-code-and-the-ai-that-cant-tell-im-1e2l)
 
-Publisher of [graphicle.dev](https://www.graphicle.dev/).
-Publisher of [counthis.app](https://www.counthis.app/). 
-Publisher of [toktail.app](https://www.toktail.app/).
-Publisher of [i18n.software](https://www.i18n.software/). 
+Publisher of [YAH Software](https://yah.software/) and an OpenSource **Go** and **Rust** developer.
 
-<b>📞 Let's connect 🚀</b> &mdash; Book an appointment through [📅 cal.com/andreimerlescu](https://cal.com/andreimerlescu)
+<b>📞 Let's connect 🚀</b> &mdash; Follow me on [𝕏.com/andreimerlescu](https://x.com/andreimerlescu)
 
 **Open Source Suite — Sovereign Software**
 
