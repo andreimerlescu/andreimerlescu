@@ -5,7 +5,7 @@
 
 **I'm a:** 21+ Year Computer Engineer · Entrepreneur · Neurodivergent · Polyglot Programmer &amp; Speaker · [Origin](https://dev.to/andreimerlescu/my-professional-story-two-names-thirty-years-of-scaffolded-code-and-the-ai-that-cant-tell-im-1e2l)
 
-Publisher of [YAH Software](https://yah.software/) and an OpenSource **Go** and **Rust** developer &mdash; **Follow me on [𝕏.com/andreimerlescu](https://x.com/andreimerlescu)**
+Publisher of [yah.software](https://yah.software/) and an OpenSource **Go** and **Rust** developer &mdash; **Follow me on [𝕏.com/andreimerlescu](https://x.com/andreimerlescu)**
 
 **Open Source Suite — Sovereign Software**
 
