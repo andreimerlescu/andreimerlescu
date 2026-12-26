@@ -11,9 +11,6 @@ Publisher of [toktail.app](https://www.toktail.app/).
 Publisher of [i18n.software](https://www.i18n.software/). 
 
 <b>📞 Let's connect 🚀</b> &mdash; Book an appointment through [📅 cal.com/andreimerlescu](https://cal.com/andreimerlescu)
-1. say hello &mdash; 15 min
-2. fractional cto &mdash; 3-hr blocks available Monday-Friday
-3. hackathon &mdash; up to 9 participants
 
 **Open Source Suite — Sovereign Software**
 
